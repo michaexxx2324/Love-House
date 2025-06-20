@@ -3,42 +3,45 @@ import { NavigationContainer } from '@react-navigation/native';
 import { createBottomTabNavigator } from '@react-navigation/bottom-tabs';
 import { Text, View, StyleSheet } from 'react-native';
 import { Ionicons } from '@expo/vector-icons';
+import HomeScreen from './Pages/Home';
+import SettingsScreen from './Pages/Setting';
+import TimeTableScreen from './Pages/TimeTable';
+import WalletScreen from './Pages/Wallet';
+// //home
+// function HomeScreen() {
+//   return (
+//     <View style={styles.container}>
+//       <Text>Home Screen</Text>
+//     </View>
+//   );
+// }
 
-//home
-function HomeScreen() {
-  return (
-    <View style={styles.container}>
-      <Text>Home Screen</Text>
-    </View>
-  );
-}
+// //settings
+// function SettingsScreen() {
+//   return (
+//     <View style={styles.container}>
+//       <Text>Settings Screen</Text>
+//     </View>
+//   );
+// }
 
-//settings
-function SettingsScreen() {
-  return (
-    <View style={styles.container}>
-      <Text>Settings Screen</Text>
-    </View>
-  );
-}
+// //timetable
+// function TimeTableScreen() {
+//   return (
+//     <View style={styles.container}>
+//       <Text>timetable Screen</Text>
+//     </View>
+//   );
+// }
 
-//timetable
-function TimeTableScreen() {
-  return (
-    <View style={styles.container}>
-      <Text>timetable Screen</Text>
-    </View>
-  );
-}
-
-//wallet
-function WalletScreen() {
-  return (
-    <View style={styles.container}>
-      <Text>wallet Screen</Text>
-    </View>
-  );
-}
+// //wallet
+// function WalletScreen() {
+//   return (
+//     <View style={styles.container}>
+//       <Text>wallet Screen</Text>
+//     </View>
+//   );
+// }
 
 const Tab = createBottomTabNavigator();
 
