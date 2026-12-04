@@ -1,0 +1,49 @@
+{
+  "expo": {
+    "name": "LoveHouse",
+    "slug": "lovehouse",
+    "scheme": "lovehouse",
+    "version": "0.1.0",
+    "orientation": "portrait",
+    "icon": "./assets/icon.png",
+    "userInterfaceStyle": "light",
+    "newArchEnabled": true,
+    "plugins": [
+      "expo-router",
+      "expo-secure-store",
+      [
+        "expo-local-authentication",
+        {
+          "faceIDPermission": "LoveHouse 使用 Face ID 解鎖你的私密記錄。"
+        }
+      ],
+      [
+        "expo-image-picker",
+        {
+          "photosPermission": "LoveHouse 需要存取相簿，讓你把相片附加到日曆事件。",
+          "cameraPermission": "LoveHouse 需要使用相機，讓你直接拍攝相片附加到事件。",
+          "microphonePermission": false
+        }
+      ],
+      "expo-sharing"
+    ],
+    "ios": {
+      "supportsTablet": false,
+      "bundleIdentifier": "app.lovehouse.mobile"
+    },
+    "android": {
+      "package": "app.lovehouse.mobile",
+      "adaptiveIcon": {
+        "backgroundColor": "#E6F4FE",
+        "foregroundImage": "./assets/android-icon-foreground.png",
+        "backgroundImage": "./assets/android-icon-background.png",
+        "monochromeImage": "./assets/android-icon-monochrome.png"
+      },
+      "predictiveBackGestureEnabled": false
+    },
+    "web": {
+      "favicon": "./assets/favicon.png",
+      "bundler": "metro"
+    }
+  }
+}
